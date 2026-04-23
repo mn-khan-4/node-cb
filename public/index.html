@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>nodecb — Widget Demo</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 40px 20px;
+    }
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap');
+    h1 { font-size: 2rem; font-weight: 700; color: #00d4d4; }
+    p { color: #8b949e; font-size: 1rem; text-align: center; max-width: 480px; line-height: 1.6; }
+    code {
+      background: #161b22;
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 8px;
+      padding: 16px 24px;
+      font-size: 13px;
+      color: #00d4d4;
+      white-space: pre;
+      display: block;
+      max-width: 560px;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <h1>nodecb Widget</h1>
+  <p>The chat bubble is in the bottom-right corner. Click it to open the chatbot.</p>
+  <p>To embed on any page, add this single line before <code>&lt;/body&gt;</code>:</p>
+  <code>&lt;script src="http://YOUR_SERVER:3500/widget.js"
+  data-server="http://YOUR_SERVER:3500"
+  data-title="Chat with us"
+  data-greeting="Hi! How can I help?"&gt;&lt;/script&gt;</code>
+
+  <!-- The widget itself -->
+  <script
+    src="/widget.js"
+    data-server=""
+    data-title="AutoZone Support"
+    data-greeting="Hi! Welcome to AutoZone. How can I help you today?"
+  ></script>
+</body>
+</html>
